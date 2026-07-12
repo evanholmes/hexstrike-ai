@@ -1,0 +1,5 @@
+hexstrike_env/
+hexstrike.log
+__pycache__/
+*.pyc
+.env
